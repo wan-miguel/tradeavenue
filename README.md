@@ -45,7 +45,7 @@ PHP, MySQL/MariaDB, JavaScript, HTML, CSS, Chart.js, Groq API (REST), PHPMailer 
 
 - Led the team and the requirements gathering with the business owner
 - Designed the database architecture
-- Built the POS and inventory modules
+- Built the POS, inventory, and decision support modules
 - Wrote the thesis documentation and system evaluation
 
 The system was evaluated against ISO 25010 by 10 respondents from the business and scored 3.65 out of 4 overall.
