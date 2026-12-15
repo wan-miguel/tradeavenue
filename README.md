@@ -98,3 +98,7 @@ No license is specified, so all rights are reserved. This was built for a real b
 ## Author
 
 **Juan Miguel Evangelista** · [Portfolio](https://miguel.ct.ws/index.html?i=1) · [GitHub](https://github.com/wan-miguel) · [LinkedIn](https://www.linkedin.com/in/juan-miguel-evangelista-454166452/)
+**Clarence Bayron**
+**Marjorie Ann Moina**
+**Eulene Margarette Peñalosa**
+**Mondrian James Vicente**
