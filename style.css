@@ -1,0 +1,197 @@
+:root {
+    --xbox-green: #168217;
+    --bg-dark: #0a0a0a;
+    --card-bg: rgba(255, 255, 255, 0.06);
+    --card-border: rgba(255, 255, 255, 0.1);
+    --text-main: #ffffff;
+    --text-dim: rgba(255, 255, 255, 0.5);
+    --danger: #ff3e3e;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body.login-page {
+    background-color: var(--bg-dark);
+    background-image: 
+        radial-gradient(circle at 100% 0%, rgba(22, 130, 23, 0.15) 0%, transparent 50%),
+        url('images/background2.png'); /* Kept your background image */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;
+    min-height: 100vh;
+    padding-right: 100px;
+    color: var(--text-main);
+    overflow: hidden;
+}
+
+/* Status Bar in Login */
+.login-status-bar {
+    position: absolute;
+    top: 40px;
+    right: 60px;
+    display: flex;
+    gap: 20px;
+}
+
+.status-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.status-item i { font-size: 20px; color: var(--text-dim); }
+.online { color: var(--xbox-green) !important; }
+.offline { color: var(--danger) !important; }
+
+.background-decor {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: var(--xbox-green);
+    border-radius: 50%;
+    top: -10%;
+    right: -5%;
+    filter: blur(120px);
+    opacity: 0.2;
+    z-index: 0;
+}
+
+.login-container {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    width: 800px; /* Reduced from 950px */
+    height: 480px; /* Reduced from 580px */
+    border-radius: 24px;
+    box-shadow: 0 40px 80px rgba(0,0,0,0.6);
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.login-left {
+    flex: 1.1;
+    padding: 40px 50px; /* Tighter padding for smaller box */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(20, 20, 20, 0.9) 0%, rgba(10, 10, 10, 0.95) 100%);
+}
+
+h2 { 
+    font-size: 1.75rem; 
+    font-weight: 600;
+    letter-spacing: 1px; 
+    margin-bottom: 8px; 
+    color: var(--text-main); 
+}
+
+.subtitle { 
+    color: var(--text-dim); 
+    font-size: 0.8rem; 
+    margin-bottom: 30px; 
+    line-height: 1.5;
+}
+
+.input-group {
+    background: rgba(255, 255, 255, 0.04);
+    width: 100%;
+    padding: 12px 18px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.input-group:focus-within {
+    border-color: var(--xbox-green);
+    background: rgba(255, 255, 255, 0.07);
+    transform: translateX(5px); /* Subtle shift on focus */
+}
+
+.input-group .icon { color: var(--xbox-green); font-size: 1.2rem; }
+
+.input-group input {
+    background: transparent;
+    border: none;
+    outline: none;
+    margin-left: 15px;
+    width: 100%;
+    color: white;
+    font-size: 0.95rem;
+}
+
+.btn-main {
+    background: var(--xbox-green);
+    height: 50px;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    letter-spacing: 1.5px;
+    margin-top: 15px;
+    box-shadow: 0 10px 20px rgba(22, 130, 23, 0.2);
+}
+
+.btn-main:hover {
+    background: #1eb31f;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(22, 130, 23, 0.3);
+}
+
+.login-right {
+    flex: 0.9;
+    position: relative;
+    background: #000;
+}
+
+.image-wrapper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.7; /* Darker image to match theme */
+}
+
+.image-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    /* Gradient transition from the login form to the image */
+    background: linear-gradient(to right, rgba(10, 10, 10, 1) 0%, rgba(10, 10, 10, 0.2) 100%);
+}
+
+/* Animation for failed login */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-8px); }
+    50% { transform: translateX(8px); }
+    75% { transform: translateX(-8px); }
+}
+
+/* Status colors */
+.online { color: #168217 !important; }
+.offline { color: #ff3e3e !important; }
+
+/* Status Bar positioning */
+.login-status-bar {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    display: flex;
+    gap: 15px;
+    z-index: 10;
+}
